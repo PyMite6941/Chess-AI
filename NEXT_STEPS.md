@@ -185,7 +185,7 @@ higher-upside path to a genuinely stronger net than more supervised Stockfish la
 
 `chessnet.pth` (Stockfish, 3.73 MB), `sf_dataset.npz` (200k labels), `chessnet_human1m.pth`
 (the deployed human model), `validation_set.npz` (the held-out set built for this compare).
-Notebook: https://www.kaggle.com/code/mattgresham/notebook0e22426def/edit — the compare is
+Notebook: https://www.kaggle.com/code/<kaggle-user>/notebook0e22426def/edit — the compare is
 reproducible with `python evaluate.py --compare chessnet.pth chessnet_human1m.pth`.
 
 ### The trap waiting at the comparison step

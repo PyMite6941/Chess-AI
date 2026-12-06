@@ -341,8 +341,8 @@ Run a training job as a **headless batch kernel** (a folder with `train_batch.py
 
 ```bash
 kaggle kernels push -p <folder> --accelerator NvidiaTeslaT4   # launch on Kaggle's GPU
-kaggle kernels status mattgresham/<slug>                       # poll: RUNNING / COMPLETE / ERROR
-kaggle kernels output mattgresham/<slug> -p <dir>              # download outputs when COMPLETE
+kaggle kernels status <kaggle-user>/<slug>                       # poll: RUNNING / COMPLETE / ERROR
+kaggle kernels output <kaggle-user>/<slug> -p <dir>              # download outputs when COMPLETE
 ```
 
 - **PIN THE T4.** `machine_shape: "NvidiaTeslaT4"` in the metadata AND `--accelerator
@@ -364,7 +364,7 @@ kernel-metadata.json) — copy it as a template for the next batch job.
 - **SAVE A VERSION once a long run finishes.** A draft notebook (version 0) has no downloadable
   artifact — the only route to the files is the Output panel in the editor tab. On 2026-07-15
   that tab froze repeatedly and the trained model was stranded on Kaggle. A saved version is
-  durable and pullable with `kaggle kernels output mattgresham/<notebook> -p .` (needs
+  durable and pullable with `kaggle kernels output <kaggle-user>/<notebook> -p .` (needs
   `~/.kaggle/kaggle.json`, which is **not** currently set up on this laptop). Note "Save & Run
   All" *re-runs the whole notebook* — including a 47-min labelling cell — so use **Quick Save**.
 - **The editor tab freezes when a cell has huge output.** The labelling cell printed a rate line
